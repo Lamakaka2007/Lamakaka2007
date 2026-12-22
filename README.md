@@ -6,7 +6,7 @@
 ### Projects
 
 * 🥈 **[PraktIQ](https://github.com/Lamakaka2007/peche-sim-hub)** ([live demo](https://praktiq-az.vercel.app)): try a profession in the browser, risk-free. Dentistry, data & CNC, electronics and car service simulators built with JavaScript, Three.js and A-Frame. I was the team lead; the project took 2nd place at the "İdeaton – İdeyadan məşğulluğa" final in Baku, December 2026, organized by Azerbaijan's State Employment Agency.
-* 🎮 **[CSSBOX](https://github.com/Lamakaka2007/css-cosmic-game)**: a browser game that teaches CSS. Write real code to clear 20 levels, from Flexbox and Grid to transforms, with accounts, saved progress and a leaderboard. Built with Java, Spring Boot and JavaScript.
+* 🎮 **[CSSBOX](https://github.com/Lamakaka2007/css-cosmic-game)** ([play online](https://cssbox-game.vercel.app)): a browser game that teaches CSS. Write real code to clear 20 levels, from Flexbox and Grid to transforms. The full Java and Spring Boot version adds accounts and a leaderboard.
 * 🏰 **[cpp-dungeon-generator](https://github.com/Lamakaka2007/cpp-dungeon-generator)**: 2D procedural dungeon generator, a C++ GDExtension for Godot 4.
 
 ### Contact
