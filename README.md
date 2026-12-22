@@ -1,27 +1,13 @@
-# Hi there, I'm Huseyn 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
+  <img src="light.svg" alt="Huseyn Hasanov, Computer Science / Software Engineering student at Khazar University. Team Lead of PheoNex, 2nd place of 11 teams at the Ideathon 'From Idea to Employment', 2026.">
+</picture>
 
-### 👨‍💻 About Me
-* 🎓 Computer Science / Software Engineering Student
-* 💡 Passionate about **C++**, **Algorithms & Data Structures**, and **Game Development**
-* 🏆 Active Competitive Programmer
-* 🛠️ Currently building C++ GDExtension modules and custom systems for Godot Engine
+### Projects
 
----
+* 🥈 **[PraktIQ](https://github.com/Lamakaka2007/peche-sim-hub)** ([live demo](https://praktiq-az.vercel.app)): try a profession in the browser, risk-free. Dentistry, data & CNC, electronics and car service simulators built with JavaScript, Three.js and A-Frame. I was the team lead of **PheoNex**; the project took 2nd place at the "İdeaton – İdeyadan məşğulluğa" final in Baku, December 2026, organized by Azerbaijan's State Employment Agency.
+* 🏰 **[cpp-dungeon-generator](https://github.com/Lamakaka2007/cpp-dungeon-generator)**: 2D procedural dungeon generator, a C++ GDExtension for Godot 4.
 
-## 🥈 Achievements
-**2nd place, Ideathon "From Idea to Employment"** ("İdeaton – İdeyadan məşğulluğa"), Baku final, December 2026
-* Team **PheoNex**, representing Khazar University, 11 teams competing
-* Organized by the State Employment Agency under Azerbaijan's Ministry of Labour and Social Protection of Population
-* Our project: **PraktIQ**, a simulator that turns theory into hands-on practice
+### Contact
 
----
-
-## 🚀 Key Projects
-* 🥈 **[PraktIQ](https://github.com/Lamakaka2007/peche-sim-hub)** — Try a profession in the browser, risk-free: dentistry, data & CNC, electronics and car service simulators. Team project built with JavaScript, Three.js and A-Frame. **[Live demo](https://praktiq-az.vercel.app)**
-* 🏰 **[cpp-dungeon-generator](https://github.com/Lamakaka2007/cpp-dungeon-generator)** — 2D Procedural Dungeon Generator using C++ GDExtension for Godot 4.
-
----
-
-### 📬 Connect with me
-* **Email:** huseynhesenov200709@gmail.com
-* **Codeforces:** https://codeforces.com/profile/Huseyn_Lamakaka
+[Email](mailto:huseynhesenov200709@gmail.com) | [Codeforces](https://codeforces.com/profile/Huseyn_Lamakaka)
